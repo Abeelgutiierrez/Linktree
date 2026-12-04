@@ -21,3 +21,12 @@ Todos los enlaces están en `index.html`:
 - Contactar: WhatsApp de ANAX (`wa.me/34640741808`)
 
 Los datos que se ven en los ejemplos (Tinta Norte Studio, Laia Puig Ferrer…) son ficticios.
+
+## Desplegar en EasyPanel
+
+1. Crear un servicio **App** y conectar este repositorio de GitHub (rama `main`).
+2. En **Build**, elegir **Dockerfile** (ruta `Dockerfile`).
+3. En **Domains**, poner el puerto **80**.
+4. Pulsar **Deploy**.
+
+La imagen es nginx sirviendo los archivos estáticos (configuración en `nginx.conf`).
