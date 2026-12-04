@@ -1,0 +1,117 @@
+/* ANAX · enlaces. Una columna para el móvil: logo, dos productos con su «foto» y contactar.
+   Mismos colores, letras y tarjetas que las webs de Reservas y Firma. */
+@font-face { font-family: "Unbounded"; src: url("fonts/unbounded.woff2") format("woff2"); font-weight: 200 900; font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url("fonts/instrument-sans.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+
+:root {
+  --negro: #000000;
+  --claro-2: #b4b8c1;
+  --papel: #f2f3f5;
+  --hoja: #ffffff;
+  --tinta: #0e0f12;
+  --grafito: #4d515b;
+  --hilo: #dcdfe5;
+  --x: #2e7bff;
+  --x-texto: #1858d6;
+  --verde: #157a3c;
+  --wa: #25d366;
+  --chat: #efeae2;
+  --chat-sale: #d9fdd3;
+  --sombra: 0 1px 2px rgba(14, 15, 18, 0.04), 0 10px 28px -16px rgba(14, 15, 18, 0.18);
+  --display: "Unbounded", "Instrument Sans", system-ui, sans-serif;
+  --texto: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; background: var(--papel); }
+body { min-height: 100vh; background: var(--papel); color: var(--tinta); font: 400 16px/1.5 var(--texto); -webkit-font-smoothing: antialiased; }
+.icono { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+:focus-visible { outline: 3px solid var(--x); outline-offset: 3px; }
+
+/* ── Arriba, en negro como las portadas de las webs */
+.cabecera { background: var(--negro); color: var(--hoja); text-align: center; padding: 34px 20px 64px; }
+.logo { display: block; width: 128px; height: auto; margin: 0 auto; overflow: visible; }
+.logo .trazo { fill: none; stroke: currentColor; stroke-width: 44; stroke-linecap: round; stroke-linejoin: round; }
+.logo .x { stroke: var(--x); }
+.cabecera p { margin-top: 14px; color: var(--claro-2); font-size: 15px; }
+
+/* ── La columna de enlaces sube sobre el negro */
+.enlaces { width: 100%; max-width: 440px; margin: -40px auto 0; padding: 0 16px 36px; display: grid; gap: 16px; }
+
+.producto {
+  display: block; overflow: hidden; text-decoration: none; color: inherit;
+  background: var(--hoja); border-radius: 16px; box-shadow: var(--sombra);
+  transition: transform 0.12s ease, box-shadow 0.15s ease;
+}
+.producto:hover { box-shadow: 0 1px 2px rgba(14, 15, 18, 0.05), 0 16px 34px -16px rgba(14, 15, 18, 0.28); }
+.producto:active { transform: scale(0.99); }
+.producto:focus-visible { border-radius: 16px; }
+
+/* La «foto»: un trozo de cada producto sobre negro */
+.foto { background: var(--negro); padding: 18px 18px 0; }
+.foto > * { border-radius: 12px 12px 0 0; }
+
+.pie-tarjeta { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 18px 18px; }
+.pie-tarjeta h2 { font: 600 19px/1.2 var(--display); letter-spacing: -0.02em; }
+.pie-tarjeta p { margin-top: 3px; color: var(--grafito); font-size: 15px; }
+.flecha {
+  width: 44px; height: 44px; flex: none; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--tinta); color: var(--hoja); font-size: 20px;
+}
+
+/* Reservas: el chat */
+.chat { background: var(--hoja); overflow: hidden; font-size: 14px; line-height: 1.4; }
+.chat-cab { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border-bottom: 1px solid var(--hilo); }
+.chat-cab b { display: block; font-size: 14.5px; }
+.chat-cab div span { display: block; font-size: 12.5px; color: var(--grafito); }
+.chat-avatar { width: 32px; height: 32px; border-radius: 50%; background: var(--wa); color: var(--hoja); display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.chat-avatar .icono { width: 16px; height: 16px; }
+.chat-fondo { background: var(--chat); padding: 11px 12px; display: flex; flex-direction: column; gap: 7px; }
+.msg { max-width: 84%; padding: 7px 10px 5px; border-radius: 10px; background: var(--hoja); box-shadow: 0 1px 0 rgba(14, 15, 18, 0.08); }
+.msg time { display: block; text-align: right; font-size: 11px; color: var(--grafito); }
+.msg.entra { align-self: flex-start; }
+.msg.sale { align-self: flex-end; background: var(--chat-sale); }
+.chat-agenda { padding: 10px 14px; }
+.chat-agenda b, .integro { display: flex; align-items: center; gap: 7px; color: var(--verde); font-size: 13.5px; }
+.chat-agenda i, .integro i { width: 8px; height: 8px; border-radius: 50%; background: currentColor; display: inline-block; }
+
+/* Firma: la hoja firmada */
+.hoja { background: var(--hoja); padding: 15px 16px 14px; font-size: 13.5px; }
+.hoja-cab b { display: block; font: 600 15px/1.2 var(--display); }
+.hoja-cab span { display: block; margin-top: 3px; color: var(--grafito); font-size: 12.5px; }
+.hoja-firma { margin: 12px 0 10px; border: 1px solid var(--hilo); border-radius: 10px; padding: 6px 10px 8px; background: #fafbfc; }
+.rubrica { display: block; width: 100%; max-width: 240px; height: auto; }
+.rubrica path { fill: none; stroke: var(--x-texto); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.hoja-firma span { display: block; font-size: 11.5px; color: var(--grafito); }
+
+/* ── Contactar */
+.contactar {
+  margin-top: 4px; min-height: 56px; border-radius: 999px;
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  background: var(--tinta); color: var(--hoja); text-decoration: none; font-weight: 600; font-size: 17px;
+  transition: background-color 0.15s ease;
+}
+.contactar:hover { background: #26272d; }
+.contactar:focus-visible { border-radius: 999px; }
+.nota { text-wrap: balance; text-align: center; color: var(--grafito); font-size: 14px; }
+
+/* ── Al cargar: se dibuja el logo, llegan los mensajes y se traza la firma */
+@media (prefers-reduced-motion: no-preference) {
+  .logo-anim .trazo { stroke-dasharray: 1; stroke-dashoffset: 1; animation: trazo 0.32s cubic-bezier(0.6, 0, 0.3, 1) forwards; }
+  .logo-anim .trazo:nth-child(2) { animation-delay: 0.08s; }
+  .logo-anim .trazo:nth-child(3) { animation-delay: 0.16s; }
+  .logo-anim .trazo:nth-child(4) { animation-delay: 0.24s; }
+  .logo-anim .trazo:nth-child(5) { animation-delay: 0.32s; }
+  .logo-anim .x { animation-delay: 0.55s; animation-duration: 0.36s; }
+  .chat-fondo > *, .chat-agenda { opacity: 0; transform: translateY(6px); animation: llega 0.35s ease-out forwards; }
+  .chat-fondo > :nth-child(1) { animation-delay: 0.6s; }
+  .chat-fondo > :nth-child(2) { animation-delay: 1.2s; }
+  .chat-agenda { animation-delay: 1.8s; }
+  .rubrica path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: trazo 1.3s ease-in-out 0.8s forwards; }
+  .rubrica path + path { animation-duration: 0.4s; animation-delay: 2.1s; }
+  .integro { opacity: 0; animation: llega 0.3s ease-out 2.5s forwards; }
+}
+@keyframes trazo { to { stroke-dashoffset: 0; } }
+@keyframes llega { to { opacity: 1; transform: none; } }

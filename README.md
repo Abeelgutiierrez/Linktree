@@ -1,0 +1,23 @@
+# ANAX · enlaces
+
+Página de enlaces de ANAX para la bio de Instagram: los dos productos (Reservas y Firma) y un botón para contactar por WhatsApp.
+
+Es una web estática sin dependencias: `index.html`, `styles.css`, `favicon.svg` y las fuentes de la marca en `fonts/` (Unbounded e Instrument Sans, licencia SIL OFL).
+
+## Probarla en local
+
+```
+python -m http.server 4400
+```
+
+y abrir http://localhost:4400.
+
+## Cambiar enlaces
+
+Todos los enlaces están en `index.html`:
+
+- Reservas: `https://anly-landing-reservas.xclcwq.easypanel.host/`
+- Firma: `https://anly-consentimientos.xclcwq.easypanel.host/`
+- Contactar: WhatsApp de ANAX (`wa.me/34640741808`)
+
+Los datos que se ven en los ejemplos (Tinta Norte Studio, Laia Puig Ferrer…) son ficticios.
