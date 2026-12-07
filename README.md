@@ -21,7 +21,7 @@ Todos los enlaces están en `index.html`:
 - Firma: `https://anly-consentimientos.xclcwq.easypanel.host/`
 - Contactar: WhatsApp de ANAX (`wa.me/34640741808`)
 
-Los datos que se ven en los ejemplos (Gestoría Vallès, Tinta Norte Studio…) son ficticios.
+Los datos que se ven en los ejemplos (Tinta Norte Studio…) son ficticios.
 
 ## Desplegar en EasyPanel
 
